@@ -1,0 +1,31 @@
+body
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h3
+{
+    border: 1px solid black;
+    box-shadow: 0 5px 10px gray;
+    border-radius: 5px;
+}
+div
+{
+    
+    background-color: rgb(222, 189, 196);
+    display: flex;
+    justify-content: space-evenly;
+    border: 2px solid black;
+    box-shadow: 0 5px 10px gray;
+    width: 350;
+    height: 350px;
+    padding: 10px;
+    border-radius: 10px;
+   flex-direction: column;
+    justify-content: center; 
+    align-items: center; 
+    gap: 15px;
+} 
+
